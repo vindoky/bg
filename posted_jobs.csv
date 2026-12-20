@@ -1,4 +1,61 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Cloud Native Java Architect,Full-time,,6 - 10 Years,"Sofia, Sofia City, Bulgaria",IT Services and IT Consulting,2026-12-18,2027-03-20,"Job description: Wiser Technology designs, builds, and scales complex software systems that power real-world impact. With 500+ engineers and over 25 years of experience in mission-critical environments, we help global organizations turn ambitious ideas into working solutions. Across Europe, MENA, and North America, we combine deep engineering expertise with AI and data to support leading companies in aerospace & defense, automotive, telecom & media, IT, and financial services. We're seeking an experienced Cloud-Native Architect to design and lead the development of scalable, resilient cloud-based systems. You'll be responsible for architecting solutions that leverage containerization, orchestration, and modern CI/CD practices while establishing integration strategies that connect our technology stack. This role requires deep technical expertise and the ability to mentor engineering teams on cloud-native best practices. Key Responsibilities: Architecture & Design.
+• Design cloud-native architectures using microservices patterns and container-based technologies.
+• Design, develop, and maintain enterprise applications built with Type Script, Java, Spring Boot, SAP CAP, Fiori, and SAPUI 5 within cloud-native environments (SAP BTP Cloud Foundry, Azure, AWS).
+• Architect CI/CD pipelines and Dev Ops workflows to enable rapid, reliable deployments.
+• Define and implement security best practices for containerized and orchestrated environments. Enterprise Integration
+• Establish and refine integration strategies across distributed systems and third-party services.
+• Architect, design, develop, and manage enterprise integrations using modern i Paa S platforms (e. g., SAP Integration Suite, n 8 n, and others).
+• Establish and design enterprise integrations across distributed cloud and on-premise systems, leveraging diverse communication protocols.
+• Evaluate and recommend integration technologies, APIs, and messaging patterns. Technical Leadership
+• Lead the evaluation and selection of technologies, frameworks, and platforms for new initiatives.
+• Conduct architectural reviews and provide technical guidance on design decisions.
+• Mentor and guide engineering teams on cloud-native design patterns, enterprise integrations, containerization, and orchestration.
+• Drive a culture of innovation, continuous improvement, and knowledge sharing within teams.
+• Adhere to and advocate for best practices, ensuring technical integrity, high delivery quality, and long-term maintainability of solutions. Collaboration & Governance
+• Collaborate with stakeholders, project managers, product owners, and engineering teams to translate business requirements into robust, scalable, and maintainable technical solutions.
+• Document architectural decisions and maintain architectural standards across teams. Required Experience & Qualifications Experience & Core Development
+• 8+ years of software architecture and/or senior development experience.
+• Strong Java proficiency with experience building production systems.
+• Deep expertise with Spring and the Spring ecosystem (Spring Boot, Spring Cloud, Spring Data, etc.).
+• Experience with relational and non-relational database design (Postgre SQL, SQL Server, Mongo DB). Containers, Cloud & Dev Ops
+• 5+ years of hands-on Docker experience, including image optimization, registry management, and container security.
+• 5+ years of Kubernetes experience, including cluster design, networking, storage, and advanced features (Helm, operators, custom resources).
+• Experience with container orchestration at scale.
+• CI/CD pipeline design and implementation (Jenkins, Git Lab CI, Git Hub Actions, or similar).
+• Proficiency in at least one infrastructure-as-code tool (Terraform, Cloud Formation, Ansible).
+• Solid understanding of cloud platforms (AWS, Azure, or GCP). Integration & Architecture
+• Hands-on experience with major enterprise integration platforms (e. g., SAP Integration Suite, Mule Soft, Boomi, web Methods, n 8 n, or similar).
+• Experience with cloud-to-on-premise integrations and hybrid landscapes through various protocols (e. g., HTTP, OData, SOAP, REST, IDoc, SFTP).
+• Solid understanding of API-based architectures, event-driven architecture, message queues, and enterprise integration patterns.
+• Strong understanding of microservices architecture patterns and distributed systems.
+• Integration architecture expertise, including: RESTful API design and management Message-oriented middleware (Kafka, Rabbit MQ, JMS)Event-driven architecture patterns Data integration and ETL strategies API gateways and service mesh concepts Security
+• Strong understanding of authentication and security standards (OIDC, OAuth 2. 0, SAML, JWT, TLS). Soft Skills
+• Excellent communication and mentoring abilities. Nice-to-Have Skills
+• Experience with the SAP landscape: SAP BTP, Integration Suite, and other SAP solutions
+• Service mesh experience (Istio, Linkerd)
+• Advanced observability and monitoring (Prometheus, Grafana, ELK, Jaeger)
+• Apache Kafka or event streaming platform expertise
+• Enterprise integration pattern tools (TIBCO, Mule Soft, Apache Camel)
+• Graph QL experience
+• Serverless architecture understanding
+• Certification in cloud platforms or Kubernetes (CKA, CKAD)
+• Open-source contribution or community involvement
+• Experience with Fin Tech, e-commerce, or high-scale systems Key Competencies
+• Technical Leadership: Drive architectural decisions and communicate complex concepts to both technical and non-technical stakeholders.
+• Problem-Solving: Design solutions for scalability, reliability, and security challenges.
+• Collaboration: Work effectively across teams, from frontend engineers to Dev Ops specialists.
+• Innovation: Stay current with emerging technologies and best practices in cloud-native development.
+• Attention to Detail: Ensure architectural consistency, performance optimization, and adherence to standards. What's in it for you Culture & Development:
+• Friendly Environment: We take pride in our culture, and we love spending time together.
+• Team Spirit: Be part of a supportive team that uplifts each other.
+• Mentorship and coaching. Our colleagues are experts in their field, and you can expect to have a strong team to rely on.
+• Personalized Development Program: We realize one size doesn’t fit all, so you get an individual development plan tailored specifically to your career aspirations. Social Benefits:
+• A Suite of Perks: Additional health insurance, referral bonus, and more.
+• Work Flexibility: Embrace flexible working hours and a hybrid work model.
+• Multiple Office Locations: in Sofia, Plovdiv, Stara Zagora, and Nis, you choose where you would like to work.
+• Community and Connections: Engage in exciting social events and team initiatives.
+• Empowerment: At Wiser, every role is instrumental. You will have the power to make a difference! Wiser, We Have The Code®",https://wisertech.com/,https://bg.linkedin.com/company/wiser-technology,Wiser Technology,https://media.licdn.com/dms/image/v2/D4D0BAQHgeVSbORD8gQ/company-logo_200_200/B4DZrfU9oNJMAI-/0/1764683406291/wiser_technology_logo?e=2147483647&v=beta&t=1d6WxWVN0FnI61aTblyKS5U9508o3yaOTcx2ue8RM9Y,IT Services and IT Consulting,,Public Company,https://wisertech.com/,"Sofia, Sofia City","Wiser’s mission is to empower visionary technologies to drive positive change. The company strives to be the wise choice of a software partner by offering technological innovation, domain expertise, and engineering excellence. Wiser Technology's focus is on the telecommunications, automotive, aerospace, defense, and financial industries, among others. Some of the group's top-tier clients and project partners are Airbus, Leonardo, Indra, IBM, IAV, UniCredit, ProCredit, EMAAR, Nokia, DirecTV, Bosch, Legrand. Wiser Technology actively partners with technology leaders such as IBM, Amazon, Google, Microsoft, SAP, McKinsey Digital, and E&Y Digital.",https://bg.linkedin.com/jobs/view/cloud-native-java-architect-at-wiser-technology-4504356179,2027-03-20,
 Nachwuchsausbilder (m/w/d) Kfz-Mechatroniker,Full-time,,,"Kamen, Dobrich, Bulgaria",Professional Services,2026-12-15,2027-03-20,"Lehrerfahrung? Brauchen Sie nicht. Sie bringen die Technik mit, und wir machen Sie zum Ausbilder/Dozent. Was Sie bei uns tun Vorbereitung und Durchführung von Unterweisungen Anleitung und Betreuung von Teilnehmenden im Ausbildungsalltag Unterstützung bei der Organisation und Durchführung von Beurteilungen Mitarbeit an der Weiterentwicklung von Ausbildungsinhalten und -methoden Zusammenarbeit mit Berufsschulen und internen Fachabteilungen Was Sie mitbringen Abgeschlossene Ausbildung als Kfz-Mechatroniker oder eine vergleichbare Qualifikation Freude an der Arbeit mit Menschen Kommunikationsfähigkeit und Verantwortungsbewusstsein Selbstständige und gewissenhafte Arbeitsweise Was wir Ihnen bieten Eine Arbeit mit Sinn: Was Sie vermitteln, nehmen Ihre Teilnehmenden direkt mit in ihren Berufsalltag Zertifizierte pädagogisch-didaktische Trainerausbildung, finanziert von uns Gestaltungsspielraum für Ihre eigenen Ideen in Lehrgängen Eine faire Gehaltsstruktur inkl. Weihnachts- und Urlaubsgeld sowie vermögenswirksame Leistungen Vorsorge & Gesundheit, eine arbeitgeberfinanzierte, betriebliche Altersversorgung und Zusatzkrankenversicherung. 30 Urlaubstage Kindergartenzuschuss Zuschuss zum Deutschlandticket, Fahrrad- und Job Auto-Leasing Mitgliedschaft im Urban Sports Club Klingt nach Ihnen? Dann sollten wir uns näher kennenlernen! Bewerbung direkt hier oder überwww. steep. de/karriere Jetzt bewerben Jetzt per Whats App bewerben.",http://www.steep.de,https://de.linkedin.com/company/steep-gmbh,steep GmbH,https://steep.de/wp-content/uploads/Icon_LW_Consulting.png,Professional Services,,,http://www.steep.de,35 Standorten und rund 800 Mitarbeiterinnen und Mitarbeitern in Deutschland und Europa. Unsere Stärke ist,"Die steep GmbH ist ein international erfolgreicher Dienstleister mit mehr als 35 Standorten und rund 800 Mitarbeitern in Deutschland und Europa.
 
 Neben den Kernfähigkeiten in den Bereichen Radar Systems Support, IT-Services, Systemintegration, Training und Mobile Netze zeichnet sich steep durch ein weiteres großes Kompetenzspektrum aus: In Kombination mit den Geschäftsbereichen Logistik und Technische Dokumentation, Material Management, EMV-Service, Managed Services in Partnership und Facility Management profitieren unsere Kunden von der einzigartigen Möglichkeit, alle aufeinander abgestimmten Einzelleistungen in einer gesamtheitlichen Lösung aus einer Hand zu erhalten.
